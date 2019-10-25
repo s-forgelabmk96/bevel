@@ -7,7 +7,7 @@ This is the list of maintainers, including their github profiles for direct comm
 |          Name          |     GitHub Id            |       Area of expertise       |
 |------------------------|--------------------------|-------------------------------|
 | Jonathan M Hamilton    | @jonathan-m-hamilton     | Product vision                |
-| Nikolai Iushkevich     | @tkuhrt                  | Architecture                  |
+| Tracy Kuhrt            | @tkuhrt                  | Architecture                  |
 | Sownak Roy             | @sownak                  | Architecture, Development     |
 | Juraj Durech           | @juraj-durech            | Architecture, Development     |
 
