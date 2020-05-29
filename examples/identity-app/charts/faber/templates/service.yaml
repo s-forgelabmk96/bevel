@@ -8,11 +8,15 @@ spec:
   ports:
   - name: indy-faber-service
     port: {{ $.Values.service.ports.service }}
-    targetPort: 8020
+    targetPort: {{ $.Values.service.ports.service }}
     nodePort: {{ $.Values.service.ports.service }}
   - name: indy-faber-endpoint
     port: {{ $.Values.service.ports.endpoint }}
-    targetPort: 8021
+    targetPort: {{ $.Values.service.ports.endpoint }}
     nodePort: {{ $.Values.service.ports.endpoint }}
+  - name: indy-faber-webhook
+    port: {{ $.Values.service.ports.webhook }}
+    targetPort: {{ $.Values.service.ports.webhook }}
+    nodePort: {{ $.Values.service.ports.webhook }}
   selector:
     app: "{{ $.Values.metadata.name }}"
