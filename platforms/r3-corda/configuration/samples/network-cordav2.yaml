@@ -58,7 +58,6 @@ network:
       # Kubernetes cluster deployment variables. The config file path and name has to be provided in case
       # the cluster has already been created.
       k8s:
-        region: "cluster_region"
         context: "cluster_context"
         config_file: "cluster_config"
 
@@ -153,7 +152,6 @@ network:
       # Kubernetes cluster deployment variables. The config file path and name has to be provided in case
       # the cluster has already been created.
       k8s:
-        region: "cluster_region"
         context: "cluster_context"
         config_file: "cluster_config"
 
@@ -235,7 +233,6 @@ network:
       # Kubernetes cluster deployment variables. The config file path and name has to be provided in case
       # the cluster has already been created.
       k8s:
-        region: "cluster_region"
         context: "cluster_context"
         config_file: "cluster_config"
 
@@ -316,7 +313,6 @@ network:
       # Kubernetes cluster deployment variables. The config file path and name has to be provided in case
       # the cluster has already been created.
       k8s:
-        region: "cluster_region"
         context: "cluster_context"
         config_file: "cluster_config"
 
@@ -397,7 +393,6 @@ network:
       # Kubernetes cluster deployment variables. The config file path and name has to be provided in case
       # the cluster has already been created.
       k8s:
-        region: "cluster_region"
         context: "cluster_context"
         config_file: "cluster_config"
 
