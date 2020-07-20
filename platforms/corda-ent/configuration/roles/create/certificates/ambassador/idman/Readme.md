@@ -1,4 +1,4 @@
-## ROLE: create/certificates/ambassador
+## ROLE: create/certificates/ambassador/idman
 This role generates the ambassador certificates and Kubernetes secret required for idman communication.
 
 ### Tasks
