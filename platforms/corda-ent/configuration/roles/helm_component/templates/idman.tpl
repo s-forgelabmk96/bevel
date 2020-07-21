@@ -10,7 +10,7 @@ spec:
   chart:
     git: {{ git_url }}
     ref: {{ git_branch }}
-    path: {{ charts_dir }}/generate-pki
+    path: {{ charts_dir }}/idman
   values:
     nodeName: {{ node_name }}
     metadata:
