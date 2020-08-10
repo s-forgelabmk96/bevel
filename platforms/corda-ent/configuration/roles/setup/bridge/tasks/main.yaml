@@ -35,7 +35,7 @@
     component_name: "{{ peer.firewall.bridge.name }}"
     type: bridge
     name: "{{ org.name | lower }}"
-    corda_service_version: "bridge"
+    corda_service_version: "firewall"
     component_ns: "{{ org.name | lower }}-ent"
     git_url: "{{ org.gitops.git_ssh }}"
     git_branch: "{{ org.gitops.branch }}"
