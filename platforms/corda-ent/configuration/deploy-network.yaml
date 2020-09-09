@@ -55,11 +55,30 @@
       loop_var: org
     when: org.type == 'cenm'
 
+  # ----------------------------------------------------------------------  
+  # Wait for cenm services to respond  
+  - name: Check that CENM uri are reachable
+    uri:
+      url: "{{ item.uri }}/status"
+      validate_certs: no
+    register: this
+    until: this.status == 200
+    loop: "{{ network['orderers'] }}"
+    retries: "{{ network.env.retry_count}}"
+    delay: 50
+ 
   # ----------------------------------------------------------------------   
-  # Create value file for node
-  - name: Create value file for node
+  # Setup Corda Node services for the network
+  - name: Setup Corda Node services
     include_role:
       name: setup/node
+    vars:
+      services: "{{ org.services }}"
+      organisation: "{{ org.name | lower }}"
+      component_ns: "{{ org.name | lower }}-ent"
+      kubernetes: "{{ org.k8s }}"
+      vault: "{{ org.vault }}"
+      gitops: "{{ org.gitops }}"
     loop: "{{ network['organizations'] }}"
     loop_control:
       loop_var: org
