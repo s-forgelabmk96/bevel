@@ -57,10 +57,10 @@ network:
     # The above domain name is formed by the http://(peer.name).(org.external_url_suffix):(ambassador constellation port)/
     # In the example (for tessera ) below, the domain name is formed by the https://(peer.name).(org.external_url_suffix):(ambassador default port)
     tm_nodes: 
-      - "https://carrier.test.quorum.blockchaincloudpoc.com:8443"
-      - "https://manufacturer.test.quorum.blockchaincloudpoc.com:8443"
-      - "https://store.test.quorum.blockchaincloudpoc.com:8443"
-      - "https://warehouse.test.quorum.blockchaincloudpoc.com:8443"
+      - "https://carrier.test.quorum.blockchaincloudpoc.com"
+      - "https://manufacturer.test.quorum.blockchaincloudpoc.com"
+      - "https://store.test.quorum.blockchaincloudpoc.com"
+      - "https://warehouse.test.quorum.blockchaincloudpoc.com"
   
   # Allows specification of one or many organizations that will be connecting to a network.
   organizations:
@@ -118,8 +118,8 @@ network:
             port: 8546
             ambassador: 15011       #Port exposed on ambassador service (use one port per org if using single cluster)
           transaction_manager:
-            port: 8443          # use port: 9001 when transaction_manager = "constellation"
-            ambassador: 8443    # use ambassador: 15012 when transaction_manager = "constellation"
+            port: 443          # use port: 9001 when transaction_manager = "constellation"
+            ambassador: 443    # use ambassador: 15012 when transaction_manager = "constellation"
           raft:                     # Only used if consensus = 'raft'
             port: 50401
             ambassador: 15013
@@ -188,8 +188,8 @@ network:
             port: 8546
             ambassador: 15021       #Port exposed on ambassador service (use one port per org if using single cluster)
           transaction_manager:
-            port: 8443          # use port: 9001 when transaction_manager = "constellation"
-            ambassador: 8443    # use ambassador: 15022 when transaction_manager = "constellation"
+            port: 443          # use port: 9001 when transaction_manager = "constellation"
+            ambassador: 443    # use ambassador: 15022 when transaction_manager = "constellation"
           raft:                     # Only used if consensus = 'raft'
             port: 50401
             ambassador: 15023
@@ -263,8 +263,8 @@ network:
             port: 8546
             ambassador: 15031       #Port exposed on ambassador service (use one port per org if using single cluster)
           transaction_manager:
-            port: 8443          # use port: 9001 when transaction_manager = "constellation"
-            ambassador: 8443    # use ambassador: 15032 when transaction_manager = "constellation"
+            port: 443          # use port: 9001 when transaction_manager = "constellation"
+            ambassador: 443    # use ambassador: 15032 when transaction_manager = "constellation"
           raft:                     # Only used if consensus = 'raft'
             port: 50401
             ambassador: 15033
@@ -330,8 +330,8 @@ network:
             port: 8546
             ambassador: 15041       #Port exposed on ambassador service (use one port per org if using single cluster)
           transaction_manager:
-            port: 8443          # use port: 9001 when transaction_manager = "constellation"
-            ambassador: 8443    # use ambassador: 15042 when transaction_manager = "constellation"
+            port: 443          # use port: 9001 when transaction_manager = "constellation"
+            ambassador: 443    # use ambassador: 15042 when transaction_manager = "constellation"
           raft:                     # Only used if consensus = 'raft'
             port: 50401
             ambassador: 15043
