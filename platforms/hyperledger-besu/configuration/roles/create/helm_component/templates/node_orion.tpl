@@ -58,7 +58,7 @@ spec:
       name: orion
       tls: {{ network.config.tm_tls }}
       confdir: /etc/config
-{% if network.config.tm_tls == True %}
+{% if network.config.tm_tls %}
       url: "https://{{ name }}.{{ external_url }}"
 {% else %}
       url: "http://{{ name }}.{{ external_url }}"
@@ -78,7 +78,7 @@ spec:
       secretprefix: {{ vault.secret_path | default('secret') }}/{{ component_ns }}/crypto/{{ peer.name }}
       serviceaccountname: vault-auth
       keyname: data
-      oriondir: orion
+      tmdir: tm
       tlsdir: tls
       role: vault-role
       authpath: besu{{ name }}

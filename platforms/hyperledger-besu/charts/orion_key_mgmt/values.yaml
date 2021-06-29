@@ -34,6 +34,11 @@ vault:
   #Eg. role: my-identity
   role:
 
+  # Provide the service account name autheticated to vault.
+  # NOTE: Make sure that the service account is already created and autheticated to use the vault.
+  # Eg. serviceAccountName: vault-auth
   serviceaccountname: 
 
-  orionprefix: 
+  # Provide the vault path where the tm secrets are stored
+  # Eg. secretprefix: secret/warehouse-bes/crypto/warehouse/tm
+  tmprefix: 

@@ -35,7 +35,7 @@ spec:
           - name: VAULT_APP_ROLE
             value: {{ $.Values.vault.role }}
           - name: VAULT_ORION_SECRET_PREFIX
-            value: "{{ $.Values.vault.orionprefix }}"
+            value: "{{ $.Values.vault.tmprefix }}"
           command: ["/bin/bash", "-c"]
           args:
             - |-
