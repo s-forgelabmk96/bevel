@@ -59,12 +59,14 @@ spec:
       role: vault-role
       authpath: quorum{{ name }}
     tessera:
-      dburl: "jdbc:mysql://{{ peer.name }}:3306/demodb"
+      dburl: "jdbc:mysql://{{ peer.name }}-tessera:3306/demodb"
       dbusername: demouser
 {% if network.config.tm_tls == 'strict' %}
       url: "https://{{ peer.name }}.{{ external_url }}:{{ peer.transaction_manager.ambassador }}"
+      clienturl: "http://{{ peer.name }}-tessera:{{ peer.tm_clientport.port }}"
 {% else %}
       url: "http://{{ peer.name }}.{{ external_url }}:{{ peer.transaction_manager.ambassador }}"
+      clienturl: "http://{{ peer.name }}-tessera:{{ peer.tm_clientport.port }}"
 {% endif %}
       othernodes:
 {% for tm_node in network.config.tm_nodes %}
