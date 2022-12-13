@@ -111,6 +111,12 @@
       build_path: "{{ playbook_dir }}/build"
     when: network.config.consensus == 'ethash'
 
+  # This role generates the genesis.json
+  - name: "Generate genesis file"
+    include_role:
+       name: create/genesis/{{network.config.consensus}}    
+    vars:
+      build_path: "./build"
   # This role deploy validator nodes. Validator nodes do not use Orion crypto.
   - name: "Deploy validator nodes"
     include_role:
