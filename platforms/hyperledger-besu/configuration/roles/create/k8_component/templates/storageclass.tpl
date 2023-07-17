@@ -1,12 +1,12 @@
 apiVersion: helm.toolkit.fluxcd.io/v2beta1
 kind: HelmRelease
 metadata:
-  name: {{ component_name }}
-  namespace: {{ org_name }}-bes
+  name: {{ sc_name }}
+  namespace: {{ org_name }}-{{ platform_suffix }}
   annotations:
     flux.weave.works/automated: "false"
 spec:
-  releaseName: {{ component_name }}
+  releaseName: {{ sc_name }}
   interval: 1m
   chart:
     spec:
@@ -17,7 +17,7 @@ spec:
         namespace: flux-{{ network.env.type }}
   values:
     metadata:
-      name: {{ component_name }}
+      name: {{ sc_name }}
     cloud_provider: {{ cloudProvider }}
     reclaimPolicy: Delete
     volumeBindingMode: Immediate
@@ -25,5 +25,5 @@ spec:
       - matchLabelExpressions:
           - key: failure-domain.beta.kubernetes.io/zone
             values:
-              - "{{ cloudProvider_info.region }}a"
-              - "{{ cloudProvider_info.region }}b"
+              - "{{ region }}a"
+              - "{{ region }}b"
