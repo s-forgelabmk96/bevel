@@ -15,11 +15,3 @@ global:
     cloudNativeServices: false
   vault:
     type: kubernetes # hashicorp | kubernetes
-
-node:
-  isBootnode:
-    enabled: true # false | true
-    bootnodeName:
-    bootnodeAddr:
-    bootnodePort: 30333
-    role: validator # full | validator
