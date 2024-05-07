@@ -3,7 +3,7 @@
 #
 #  SPDX-License-Identifier: Apache-2.0
 ##############################################################################################
-
+---
 global:
   serviceAccountName: vault-auth
   cluster:
@@ -14,6 +14,3 @@ global:
 
 proxy:
   provider: none # none | ambassador
-
-config:
-  nodeHost:
