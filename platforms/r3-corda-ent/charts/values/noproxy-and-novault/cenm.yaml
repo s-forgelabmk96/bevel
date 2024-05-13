@@ -19,3 +19,6 @@ storage:
 
 settings:
   removeKeysOnDelete: true # this will erase keys
+
+tls:
+  enabled: false
