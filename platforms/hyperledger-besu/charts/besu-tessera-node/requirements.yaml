@@ -1,7 +1,7 @@
 dependencies:
   - name: bevel-storageclass
     alias: storage
-    repository: "https://hyperledger.github.io/bevel"
+    repository: "file://../../../shared/charts/bevel-storageclass"
     tags:
       - storage
     version: ~1.0.0
